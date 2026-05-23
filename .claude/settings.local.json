@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(pencil)",
+      "Skill(pencil:*)",
+      "Read(//Users/limouren/agent-things/skills/pencil/**)",
+      "Bash(npm install *)",
+      "Bash(/Users/limouren/.nix-profile/bin/npm install *)"
+    ]
+  }
+}
